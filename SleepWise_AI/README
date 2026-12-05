@@ -1,0 +1,89 @@
+# SleepWise AI – Sleep Disorder Analysis and Machine Learning
+
+## Project Overview
+
+SleepWise AI is a Data Science and Machine Learning project focused on analysing sleep patterns and developing machine learning models to classify recorded sleep-disorder categories among university students.
+
+The project uses Python to explore student sleep-related data, identify patterns, investigate relationships between variables, and evaluate different machine learning classification algorithms.
+
+The main objective is to understand the dataset and investigate how machine learning can be applied to classify three recorded categories: No Sleep Disorder, Insomnia, and Sleep Apnea.
+
+## Project Objectives
+
+- Perform data cleaning and preprocessing.
+- Conduct Exploratory Data Analysis (EDA).
+- Analyse relationships between sleep patterns, student characteristics and recorded sleep-disorder categories.
+- Apply statistical tests to investigate patterns and associations.
+- Develop and compare machine learning classification models.
+- Evaluate model performance and interpret model predictions.
+
+## Technologies and Libraries
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- SciPy
+- SHAP
+- Joblib
+
+## Dataset Description
+
+The project uses the BD-Uni Sleep Disorder Dataset.
+
+The dataset contains 619 student records and information relating to:
+
+- Age and gender
+- Academic level and department
+- Sleep duration and quality of sleep
+- Stress level
+- BMI category
+- Physical activity and daily steps
+- Blood pressure and heart rate
+- Recorded sleep-disorder category
+
+The target variable contains three categories:
+
+1. No Sleep Disorder
+2. Insomnia
+3. Sleep Apnea
+
+## Project Workflow
+
+### 1. Data Inspection and Cleaning
+- Inspected dataset structure and variables.
+- Checked missing values and duplicate records.
+- Standardised categorical values.
+- Extracted daily step categories.
+- Separated systolic and diastolic blood pressure values.
+- Investigated unusual blood pressure records.
+
+### 2. Exploratory Data Analysis
+- Examined distributions of sleep-disorder categories.
+- Analysed sleep duration, sleep quality and stress levels.
+- Investigated BMI, age, physical activity and daily steps.
+- Explored student characteristics and health-related variables.
+- Created visualisations to identify patterns in the dataset.
+
+### 3. Statistical Analysis
+Applied statistical techniques including:
+
+- Chi-square tests
+- Kruskal-Wallis tests
+- Mann-Whitney U tests
+- Spearman correlation analysis
+- Effect-size analysis
+- Multiple-testing corrections
+
+### 4. Feature Engineering and Preprocessing
+- Selected relevant predictive features.
+- Encoded categorical variables.
+- Standardised numerical features.
+- Applied an 80:20 stratified train-test split.
+- Prepared data for machine learning development.
+
+### 5. Machine Learning Model Development
+
+Several classification
