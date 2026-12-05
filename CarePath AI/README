@@ -1,1 +1,130 @@
+# CarePath AI – Predictive Population Health Platform
 
+**CarePath AI** is an AI-powered population health platform developed as part of the **Hack2Skills Challenge**. The project focuses on predictive healthcare and preventive screening by using data analysis and machine learning to identify potential health risks and support earlier intervention.
+
+## 🌐 Live Application
+
+[Visit CarePath AI](https://carepath-ai-anopa.vercel.app)
+
+## 📌 Project Overview
+
+CarePath AI aims to support a shift from reactive healthcare to preventive healthcare. By analysing population health data, the platform explores how machine learning can help identify individuals who may be at risk of developing certain health conditions and who may benefit from preventive screening.
+
+The project focuses on:
+- Predicting potential disease risks using machine learning.
+- Identifying individuals who may require preventive screening.
+- Analysing health-related data to identify patterns and trends.
+- Supporting early intervention and preventive healthcare decisions.
+- Presenting health insights through a web-based platform.
+
+## 🎯 Project Objectives
+
+- Explore the use of AI and machine learning in population health.
+- Analyse health datasets to identify relevant risk factors.
+- Develop predictive models to support preventive screening.
+- Demonstrate how data-driven insights can contribute to better healthcare planning.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Data processing and machine learning |
+| Pandas | Data cleaning and manipulation |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualisation |
+| Scikit-learn | Machine learning model development |
+| Google Colab | Model development and experimentation |
+| Supabase | Database integration |
+| Vercel | Web application deployment |
+| Google Antigravity | AI-assisted website development |
+
+## 🧠 Machine Learning and Data Analysis
+
+My contribution to the project focused on **machine learning and data analysis**, using Python in Google Colab.
+
+The documented experiments included:
+
+1. Dataset inspection and preparation.
+2. Data cleaning and integration.
+3. Adult population filtering.
+4. HbA1c-based screening category analysis.
+5. Feature selection and preparation.
+6. Random Forest model development.
+7. Model evaluation and feature importance analysis.
+
+### Dataset
+
+The documented machine learning experiments used health-related data from the **United States National Health and Nutrition Examination Survey (NHANES)**.
+
+The analysis included demographic information, diabetes-related data, HbA1c measurements and body measurements.
+
+### Model Development
+
+A Random Forest classifier was developed to explore diabetes-related preventive screening based on HbA1c categories.
+
+The model experiments examined features such as:
+- Age
+- Gender
+- BMI
+- Weight
+- Waist circumference
+- Race and ethnicity
+- Household income-related information
+
+The experiments also explored class imbalance, classification thresholds, model performance and feature importance.
+
+### Model Evaluation
+
+The experiments highlighted an important challenge: the dataset contained significantly fewer positive screening cases than negative cases.
+
+The model's results demonstrated the need for careful evaluation beyond accuracy, particularly when developing predictive screening systems.
+
+**Important:** The model is an experimental prototype and is not intended for clinical diagnosis or as a replacement for professional medical assessment.
+
+## 💻 Web Application
+
+The CarePath AI web application presents the project's population health concept and its intended use of AI-driven insights for preventive healthcare.
+
+**Live website:** [https://carepath-ai-anopa.vercel.app](https://carepath-ai-anopa.vercel.app)
+
+## 📓 Machine Learning Notebook
+
+The machine learning experiments and data analysis are available in Google Colab:
+
+[Open CarePath AI Notebook](https://colab.research.google.com/github/ummasalmaj2004-netizen/python-machine-learning-projects/blob/main/CarePath_AI.ipynb)
+
+[View GitHub Repository](https://github.com/ummasalmaj2004-netizen/python-machine-learning-projects)
+
+## 👥 Project Collaboration
+
+CarePath AI was developed collaboratively for the Hack2Skills Challenge.
+
+My main responsibilities included:
+- Health dataset exploration and analysis.
+- Data preprocessing and preparation.
+- Machine learning model development.
+- Model evaluation and experimentation.
+- Preparing machine learning outputs for integration into the platform.
+
+The website development and platform implementation were handled collaboratively with my teammate.
+
+## 🚀 Future Improvements
+
+- Expand model development and validation across additional country-specific datasets.
+- Improve model performance, especially for underrepresented positive cases.
+- Explore additional health conditions and screening indicators.
+- Improve the integration of machine learning outputs with the web application.
+- Strengthen model explainability and validation.
+
+## 🏁 Project Experience
+
+Participating in the Hack2Skills Challenge provided an opportunity to explore how machine learning, data analysis and web technologies can be combined to address real-world healthcare challenges.
+
+The project strengthened my experience in data preparation, predictive modelling, model evaluation and collaborative development.
+
+---
+
+**Project:** CarePath AI  
+**Challenge:** Hack2Skills Challenge  
+**Category:** AI / Machine Learning / Population Health  
+**Status:** Competition project prototype
